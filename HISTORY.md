@@ -1,5 +1,6 @@
 # History Versions
 
+- [v0.9.80](https://github.com/jhuckaby/Cronicle/releases/tag/v0.9.80)
 - [v0.9.63](https://github.com/jhuckaby/Cronicle/releases/tag/v0.9.63)
 - [v0.9.59](https://github.com/jhuckaby/Cronicle/releases/tag/v0.9.59)
 - [v0.9.46](https://github.com/jhuckaby/Cronicle/releases/tag/v0.9.46)
